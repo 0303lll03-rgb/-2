@@ -1039,5 +1039,43 @@ a {
   }
 }
 
+@media (max-width: 768px) {
+  .header__inner {
+    width: 100%;
+    margin: 0;
+    justify-content: flex-start;
+    gap: 0;
+  }
 
+  .header__btn {
+    margin-left: auto;
+    transform: translateX(12px);
+  }
+
+  .header__menu {
+    margin-left: 14px;
+    transform: translateX(12px);
+  }
+}
+
+@media (max-width: 700px) {
+  .header__btn,
+  .header__menu {
+    transform: translateX(4px);
+  }
+}
+
+@media (max-width: 390px) {
+  .header__btn,
+  .header__menu {
+    transform: translateX(2px);
+  }
+}
+
+@media (max-width: 360px) {
+  .header__btn,
+  .header__menu {
+    transform: none;
+  }
+}
 
